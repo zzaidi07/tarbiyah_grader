@@ -33,7 +33,7 @@ def extract_roadmap_modules(consolidated_roadmap, start_date, end_date):
     start_date_line = consolidated_roadmap.find(start_date)
     end_date_line = consolidated_roadmap.find(end_date)
     filtered_roadmap = consolidated_roadmap[start_date_line : end_date_line]
-    module_pattern = r'\d[A-Z]-\d{2}'
+    module_pattern = r'\d[A-Z][-\s]?\d{2}'
     roadmap_matches = re.findall(module_pattern, filtered_roadmap)
     lessons = []
     module_names = []
