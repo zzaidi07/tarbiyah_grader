@@ -40,7 +40,7 @@ def extract_roadmap_modules(consolidated_roadmap, start_date, end_date):
 
     for roadmap_names in roadmap_matches:
         module_names += ['BAND ' + roadmap_names[1] + ' MODULE ' + roadmap_names[0]]
-        lessons += ['Lesson ' + str(int(roadmap_names[3:5]))]
+        lessons += ['Lesson ' + str(int(roadmap_names[-2:]))]
     return module_names, lessons, roadmap_matches
 
 
